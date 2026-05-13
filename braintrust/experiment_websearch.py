@@ -8,7 +8,6 @@ from braintrust import Eval
 from braintrust import init_logger
 from openai import OpenAI
 
-
 try:
     from braintrust.wrappers import wrap_openai
 except ImportError:
